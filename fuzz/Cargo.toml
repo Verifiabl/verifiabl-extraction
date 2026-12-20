@@ -6,7 +6,7 @@ publish = false
 
 [dependencies]
 libfuzzer-sys = { version = "0.4", optional = true }
-miniz_oxide = "0.8"
+miniz_oxide = "0.9"
 serde_json = "1"
 verifiabl-extract = { path = "../crates/verifiabl-extract" }
 

@@ -36,7 +36,7 @@ jobs:
         env:
           TAG: ${{ github.event.release.tag_name }}
         run: node .github/scripts/release-tool.mjs validate-checkout "$TAG"
-      - uses: cachix/install-nix-action@75c75c31ebece974e48ebc36b4ad125bd97bd97b # v31
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
         with:
           extra_nix_config: experimental-features = nix-command flakes
       - name: Build the module, its provenance and its notices from source

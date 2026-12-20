@@ -7,6 +7,13 @@ is in [`version.json`](version.json). The ABI version in
 `dist/verifiabl-extract.json` changes on its own scale, when the meaning of an
 export changes.
 
+## [0.1.1]
+
+### Changed
+
+- Builds with Rust 1.99.1, image-webp 0.2.5, zune-core 0.5.4 and
+  miniz_oxide 0.9.1. The exports and ABI version 3 are unchanged.
+
 ## [0.1.0]
 
 The first release. It uses ABI version 3.
