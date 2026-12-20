@@ -11,7 +11,10 @@ A pixel read takes pixels that the caller decoded with its own decoder. That dec
 
 ## Report a vulnerability
 
-Use [GitHub private vulnerability reporting](https://github.com/Verifiabl/verifiabl-extraction/security/advisories/new). Do not open a public issue.
+Report a vulnerability privately. Do not open a public issue. Use one of these:
+
+- [GitHub private vulnerability reporting](https://github.com/Verifiabl/verifiabl-extraction/security/advisories/new)
+- Email to [security@verifiabl.io](mailto:security@verifiabl.io)
 
 Include:
 
@@ -19,4 +22,4 @@ Include:
 - The host and its runtime.
 - An input file that causes the problem, if you have one. Use only synthetic data. Do not send real payslips.
 
-We reply in the private advisory.
+We reply through the channel that you used.

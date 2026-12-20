@@ -3,7 +3,7 @@
     "wasiSdk": "34.0",
     "wasiLibc": "2e6fb9d8ee0c",
     "llvm": "895aa2c896ad",
-    "rustc": "1.99.0"
+    "rustc": "1.99.1"
   },
   "components": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "name": "Rust standard library",
-      "version": "1.99.0",
+      "version": "1.99.1",
       "license": "MIT OR Apache-2.0",
       "source": "https://github.com/rust-lang/rust",
       "files": [
